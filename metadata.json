@@ -1,0 +1,6 @@
+{
+  "name": "Verve Atelier",
+  "description": "Self-generating fashion storefront with Gemini-powered studio photography, smart body fit matching, and virtual try-on.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
